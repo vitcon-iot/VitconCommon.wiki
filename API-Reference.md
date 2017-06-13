@@ -7,8 +7,6 @@ VitconCommon의 모든 class는 vitcon 네임스페이스에 속한다.
 
 CRC계산 편의를 위해 작성된 라이브러리로 ZIP에서 사용하는 계산 식과 동일한 값을 제공한다.<br>
 
-`CRC polynomial : 0xED88320`
-
 ### Public Member Functions
 * Update : CRC 값을 계산
 * Reset : 계산되어있는 CRC값을 초기화
